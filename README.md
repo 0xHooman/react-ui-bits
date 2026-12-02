@@ -1,5 +1,9 @@
 # react-ui-bits
 
+[![CI](https://github.com/0xHooman/react-ui-bits/actions/workflows/ci.yml/badge.svg)](https://github.com/0xHooman/react-ui-bits/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-18%2B-61DAFB?logo=react&logoColor=black)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 Three small React + Tailwind components from a production CRM, cleaned up for accessibility and with no icon-library dependency.
 
 | Component | What it does |
