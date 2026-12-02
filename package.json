@@ -1,0 +1,21 @@
+{
+  "name": "react-ui-bits",
+  "version": "1.0.0",
+  "description": "Small accessible React + Tailwind components: star rating, status pill and loading skeletons. No icon library needed.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": ["react", "tailwind", "components", "star-rating", "skeleton", "accessibility"],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.6.0"
+  }
+}
